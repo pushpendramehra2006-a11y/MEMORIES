@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Memories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <img src="image/logo.png" class="sidebar-logo" alt="Logo">
+
+        <h2>Menu</h2>
+
+        <a href="#">Admin Login</a>
+        <a href="#">Dashboard</a>
+
+        <a href="#" onclick="openSettings(); return false;">
+            Settings
+        </a>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                Download ▼
+            </button>
+
+            <div class="dropdown-content">
+                <a href="#">Image Download</a>
+                <a href="#">Video Download</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Header -->
+    <header>
+
+        <h1 class="main-title">MEMORIES ❤️</h1>
+
+    
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search Friend..."
+                onkeyup="showSuggestions()">
+
+            <div id="suggestions"></div>
+
+        </div>
+
+    </header>
+
+    <!-- Friends Section -->
+    <section class="friends">
+
+        <h2>Our Friends</h2>
+
+        <div class="friends-container">
+
+            <div class="friend-card">
+                <img src="image/friend1.jpg" alt="Friend">
+                <h3>Rahul</h3>
+                <p>DOB: 15-06-2003</p>
+            </div>
+
+            <div class="friend-card">
+                <img src="image/friend2.jpg" alt="Friend">
+                <h3>Aman</h3>
+                <p>DOB: 20-09-2003</p>
+            </div>
+
+            <div class="friend-card">
+                <img src="image/friend3.jpg" alt="Friend">
+                <h3>Vikas</h3>
+                <p>DOB: 11-01-2004</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Settings Popup -->
+    <div id="settingsModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Theme Settings</h2>
+
+            <button onclick="darkMode()">
+                Dark Mode
+            </button>
+
+            <button onclick="lightMode()">
+                Light Mode
+            </button>
+
+            <br><br>
+
+            <button onclick="closeSettings()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
